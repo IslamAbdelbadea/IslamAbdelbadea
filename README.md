@@ -72,7 +72,7 @@ I am moving into **Security Operations**. Building apps first taught me how syst
 
 ### 🎓 Background
 
-BSc (Hons) Information Technology and Computing (Artificial Intelligence), Arab Open University, Egypt.
+BSc (Hons) Information Technology and Computing (Artificial Intelligence), an Open University award validated at Arab Open University, Egypt.
 Nine months in Egypt's **Digital Egypt Pioneers Initiative (DEPI)**, Infrastructure & Security track, Vulnerability Analyst and Penetration Tester specialisation.
 
 ### 🎯 How I Think About the Work
